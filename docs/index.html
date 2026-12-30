@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<title>Céu no bolso</title>
+<meta name="description" content="Aponte o celular e veja quais planetas, estrelas e constelações estão naquela direção.">
+<meta name="theme-color" content="#060a16">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Céu no bolso">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<canvas id="ceu" aria-label="Céu na direção do celular"></canvas>
+
+<header id="topo" hidden>
+  <p id="rumo"></p><p id="rumo2"></p>
+  <button id="aviso" hidden></button>
+</header>
+
+<footer id="base" hidden>
+  <button id="foco"><strong id="foco-nome"></strong><span id="foco-onde"></span><span id="foco-ver"></span></button>
+  <div id="guia" hidden><div aria-live="polite"><strong id="guia-texto"></strong><span id="guia-sub"></span></div><button id="guia-fim">Parar</button></div>
+  <div id="alinhar" hidden><p id="alinhar-texto"></p><div id="alinhar-astros" class="fichas"></div><div class="dupla"><button id="alinhar-ok" class="forte">Alinhar</button><button id="alinhar-fim">Cancelar</button></div></div>
+  <nav id="nav"><button id="b-catalogo">Catálogo</button><button id="b-alinhar">Alinhar</button><button id="b-vista" hidden>Ver de cima</button><button id="b-ajustes">Ajustes</button></nav>
+</footer>
+
+<main id="inicio">
+  <img src="icones/icone-192.png" alt="" width="92" height="92">
+  <h1>Céu no bolso</h1>
+  <p>Aponte o celular e veja o que está naquela direção.</p>
+  <button id="abrir" class="forte">Abrir o céu</button>
+  <p class="nota">O iPhone vai pedir acesso ao movimento e à localização. Tudo fica só no aparelho.</p>
+  <p class="nota" id="instalar" hidden>Para ter o ícone: Compartilhar, depois Adicionar à Tela de Início.</p>
+  <p class="nota" id="erro" role="alert"></p>
+</main>
+
+<section id="folha" hidden aria-modal="true" role="dialog"><div id="folha-topo"><h2 id="folha-titulo"></h2><button id="folha-fim">Fechar</button></div><div id="folha-corpo"></div></section>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

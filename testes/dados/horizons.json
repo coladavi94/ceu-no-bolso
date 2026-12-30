@@ -1,0 +1,2810 @@
+[
+ {
+  "modo": "AIRLESS",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 236.911401,
+  "alt": -13.592338
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 91.616638,
+  "alt": -84.70041
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 91.283623,
+  "alt": -3.221016
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 280.307353,
+  "alt": 31.386911
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 134.732661,
+  "alt": -48.170226
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 263.790434,
+  "alt": 39.19566
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 91.673551,
+  "alt": 59.54706
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 274.400961,
+  "alt": -36.55627
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 234.925685,
+  "alt": -13.397078
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 252.550503,
+  "alt": -83.155916
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 93.596013,
+  "alt": 16.252104
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 281.077837,
+  "alt": 13.584173
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 199.690065,
+  "alt": -49.247903
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 92.826113,
+  "alt": -68.912097
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 87.134715,
+  "alt": -49.186174
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 276.616751,
+  "alt": 76.711164
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 93.562157,
+  "alt": -36.085939
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 271.333958,
+  "alt": -15.285317
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 92.101949,
+  "alt": -3.374384
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 297.814094,
+  "alt": 88.017436
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 85.344885,
+  "alt": -24.658948
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 271.447083,
+  "alt": -36.690808
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 272.785531,
+  "alt": -5.472774
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 283.354528,
+  "alt": 53.203886
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 306.841472,
+  "alt": 52.474321
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 93.053232,
+  "alt": -26.183417
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 93.96776,
+  "alt": -29.968891
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 116.121966,
+  "alt": -75.31774
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 28.288823,
+  "alt": 40.79825
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 90.927115,
+  "alt": -67.708014
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 91.849911,
+  "alt": -69.445866
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 268.914704,
+  "alt": -79.765914
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 298.40943,
+  "alt": 48.497601
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 91.789183,
+  "alt": -7.339426
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 92.703594,
+  "alt": -9.027991
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 102.104845,
+  "alt": -31.176783
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 129.072185,
+  "alt": 10.887781
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 223.513436,
+  "alt": 73.775921
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 271.757052,
+  "alt": -2.258203
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 77.210895,
+  "alt": -23.540563
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 224.327913,
+  "alt": 34.269387
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 89.79611,
+  "alt": -35.78178
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 295.680575,
+  "alt": -63.353873
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 98.523814,
+  "alt": 40.160301
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 130.938508,
+  "alt": 10.255789
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 177.40094,
+  "alt": 75.648672
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 273.743742,
+  "alt": -21.76846
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 80.177062,
+  "alt": -5.954547
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 171.504739,
+  "alt": 38.787306
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 247.500277,
+  "alt": 60.700166
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 263.47707,
+  "alt": 43.237007
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 56.922027,
+  "alt": -67.082538
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 262.146849,
+  "alt": 29.363289
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 95.785863,
+  "alt": 20.333751
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 270.92512,
+  "alt": -2.276599
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 30.895979,
+  "alt": -75.106897
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 272.673316,
+  "alt": 19.916301
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 101.894445,
+  "alt": 41.103118
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 92.121993,
+  "alt": 11.067083
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 68.431761,
+  "alt": -44.252422
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 49.876179,
+  "alt": -40.596931
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 265.096462,
+  "alt": 19.823597
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 263.347194,
+  "alt": 23.33586
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 228.146032,
+  "alt": 63.812198
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 342.098227,
+  "alt": -31.772415
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 249.809791,
+  "alt": 59.905789
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 247.672845,
+  "alt": 61.332356
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 160.544354,
+  "alt": 76.614631
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 57.545186,
+  "alt": -37.577356
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 270.400619,
+  "alt": 1.667823
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 269.162074,
+  "alt": 3.130426
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 255.622958,
+  "alt": 23.011867
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 245.092314,
+  "alt": -21.305332
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 3.080754,
+  "alt": -66.641007
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 89.884227,
+  "alt": -7.905394
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 265.086775,
+  "alt": 37.001305
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 108.841991,
+  "alt": -64.65956
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 245.110914,
+  "alt": 37.011155
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 122.756791,
+  "alt": 47.711688
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 288.982139,
+  "alt": -27.394152
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 243.106567,
+  "alt": -21.90257
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 333.095382,
+  "alt": -65.881583
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 99.742914,
+  "alt": 9.063715
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 274.750009,
+  "alt": 21.281463
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 228.290246,
+  "alt": -66.970179
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 39.236078,
+  "alt": -62.555198
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 60.915557,
+  "alt": -46.80863
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 203.370134,
+  "alt": 66.565769
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 76.005518,
+  "alt": -38.364838
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 277.32956,
+  "alt": -9.04902
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 90.577863,
+  "alt": -8.372938
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 173.93329,
+  "alt": 67.221325
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 75.008007,
+  "alt": -24.957056
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 287.026417,
+  "alt": -28.413482
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 274.729286,
+  "alt": 0.522356
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 249.580016,
+  "alt": 56.304571
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 272.389024,
+  "alt": 65.241385
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 81.23216,
+  "alt": -29.447432
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 80.028972,
+  "alt": -33.179004
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 28.532415,
+  "alt": -71.091724
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 50.539581,
+  "alt": 56.629533
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 40.586849,
+  "alt": -61.314752
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 37.855298,
+  "alt": -62.532014
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 327.685531,
+  "alt": -62.474398
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 268.820288,
+  "alt": 58.781153
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 88.667218,
+  "alt": -11.87763
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 88.813185,
+  "alt": -13.788164
+ },
+ {
+  "modo": "AIRLESS",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 86.914024,
+  "alt": -37.542396
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 236.911401,
+  "alt": -12.945725
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 91.616638,
+  "alt": -84.053797
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 91.283623,
+  "alt": -2.574403
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 280.307353,
+  "alt": 31.414502
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 134.732661,
+  "alt": -47.523613
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 263.790434,
+  "alt": 39.216367
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 91.673551,
+  "alt": 59.557024
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 274.400961,
+  "alt": -35.909658
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 234.925685,
+  "alt": -12.750465
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 252.550503,
+  "alt": -82.509303
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 93.596013,
+  "alt": 16.308677
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 281.077837,
+  "alt": 13.651709
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 199.690065,
+  "alt": -48.60129
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 92.826113,
+  "alt": -68.265484
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 87.134715,
+  "alt": -48.539561
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 276.616751,
+  "alt": 76.715171
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 93.562157,
+  "alt": -35.439327
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 271.333958,
+  "alt": -14.638705
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 92.101949,
+  "alt": -2.727771
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 297.814094,
+  "alt": 88.018024
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 85.344885,
+  "alt": -24.012335
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 271.447083,
+  "alt": -36.044195
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 272.785531,
+  "alt": -4.826161
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 283.354528,
+  "alt": 53.216552
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 306.841472,
+  "alt": 52.487326
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 93.053232,
+  "alt": -25.536805
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 93.96776,
+  "alt": -29.322279
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 116.121966,
+  "alt": -74.671127
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 28.288823,
+  "alt": 40.817823
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 90.927115,
+  "alt": -67.061401
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 91.849911,
+  "alt": -68.799254
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 268.914704,
+  "alt": -79.119301
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 298.40943,
+  "alt": 48.512573
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 91.789183,
+  "alt": -6.692813
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 92.703594,
+  "alt": -8.381379
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63,
+   "alt": 760
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 102.104845,
+  "alt": -30.530171
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 129.072185,
+  "alt": 10.971136
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 223.513436,
+  "alt": 73.780858
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 271.757052,
+  "alt": -1.61159
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 77.210895,
+  "alt": -22.89395
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 224.327913,
+  "alt": 34.294126
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 89.79611,
+  "alt": -35.135167
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 295.680575,
+  "alt": -62.70726
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 98.523814,
+  "alt": 40.180316
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 130.938508,
+  "alt": 10.343885
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 177.40094,
+  "alt": 75.653013
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 273.743742,
+  "alt": -21.121847
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 80.177062,
+  "alt": -5.307934
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 171.504739,
+  "alt": 38.808315
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 247.500277,
+  "alt": 60.709677
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 263.47707,
+  "alt": 43.254985
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 56.922027,
+  "alt": -66.435926
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 262.146849,
+  "alt": 29.393171
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 95.785863,
+  "alt": 20.378681
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 270.92512,
+  "alt": -1.629986
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 30.895979,
+  "alt": -74.460284
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 272.673316,
+  "alt": 19.962222
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 101.894445,
+  "alt": 41.122483
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 92.121993,
+  "alt": 11.149177
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 68.431761,
+  "alt": -43.60581
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 49.876179,
+  "alt": -39.950318
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 265.096462,
+  "alt": 19.869743
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 263.347194,
+  "alt": 23.374623
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 228.146032,
+  "alt": 63.820536
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 342.098227,
+  "alt": -31.125803
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 249.809791,
+  "alt": 59.91561
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 247.672845,
+  "alt": 61.341623
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 160.544354,
+  "alt": 76.618669
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 57.545186,
+  "alt": -36.930743
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 270.400619,
+  "alt": 1.973118
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 269.162074,
+  "alt": 3.352387
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Tóquio",
+   "lat": 35.68,
+   "lon": 139.69,
+   "alt": 40
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 255.622958,
+  "alt": 23.051225
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 245.092314,
+  "alt": -20.658719
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 3.080754,
+  "alt": -65.994395
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 89.884227,
+  "alt": -7.258781
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Sun",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 265.086775,
+  "alt": 37.023696
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 108.841991,
+  "alt": -64.012947
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 245.110914,
+  "alt": 37.033538
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 122.756791,
+  "alt": 47.727077
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Moon",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 288.982139,
+  "alt": -26.747539
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 243.106567,
+  "alt": -21.255957
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 333.095382,
+  "alt": -65.23497
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 99.742914,
+  "alt": 9.162265
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mercury",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 274.750009,
+  "alt": 21.324275
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 228.290246,
+  "alt": -66.323567
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 39.236078,
+  "alt": -61.908585
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 60.915557,
+  "alt": -46.162017
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Venus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 203.370134,
+  "alt": 66.573119
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 76.005518,
+  "alt": -37.718225
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 277.32956,
+  "alt": -8.402407
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 90.577863,
+  "alt": -7.726325
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Mars",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 173.93329,
+  "alt": 67.228446
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 75.008007,
+  "alt": -24.310444
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 287.026417,
+  "alt": -27.76687
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 274.729286,
+  "alt": 0.936446
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Jupiter",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 249.580016,
+  "alt": 56.315867
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 272.389024,
+  "alt": 65.249205
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 81.23216,
+  "alt": -28.800819
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 80.028972,
+  "alt": -32.532391
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Saturn",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 28.532415,
+  "alt": -70.445112
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 50.539581,
+  "alt": 56.640691
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 40.586849,
+  "alt": -60.66814
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 37.855298,
+  "alt": -61.885401
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Uranus",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 327.685531,
+  "alt": -61.827785
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2026-12-30T23:00:00Z",
+  "az": 268.820288,
+  "alt": 58.791423
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2027-06-15T03:30:00Z",
+  "az": 88.667218,
+  "alt": -11.231018
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2028-03-20T09:00:00Z",
+  "az": 88.813185,
+  "alt": -13.141552
+ },
+ {
+  "modo": "REFRACTED",
+  "corpo": "Neptune",
+  "lugar": {
+   "nome": "Macapá",
+   "lat": 0.03,
+   "lon": -51.07,
+   "alt": 15
+  },
+  "data": "2029-10-02T18:45:00Z",
+  "az": 86.914024,
+  "alt": -36.895784
+ }
+]

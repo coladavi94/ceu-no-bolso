@@ -1,0 +1,15 @@
+{
+  "name": "ceu-no-bolso",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "montar": "node scripts/montar.mjs",
+    "test": "node --test testes/*.test.mjs",
+    "capturas": "node scripts/capturas.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1"
+  }
+}
