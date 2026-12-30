@@ -1,5 +1,5 @@
 // Gerado por scripts/montar.mjs. Guarda tudo na primeira abertura; depois disso a página abre sem internet.
-const CACHE = 'ceu-no-bolso-9032181655';
+const CACHE = 'ceu-no-bolso-e4f405524f';
 const ARQUIVOS = [
   "./",
   "LICENCAS.txt",
@@ -18,10 +18,12 @@ const ARQUIVOS = [
   "js/catalogo.js",
   "js/cidades.js",
   "js/desenho.js",
+  "js/orbitas.js",
   "js/orientacao.js",
   "js/wmm.js",
   "manifest.webmanifest",
-  "vendor/astronomy.js"
+  "vendor/astronomy.js",
+  "vendor/sgp4.js"
 ];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARQUIVOS.map((a) => new Request(a, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('ceu-no-bolso-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())));

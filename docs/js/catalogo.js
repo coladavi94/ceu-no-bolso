@@ -5,6 +5,7 @@ import { CONSTELACOES } from '../dados/constelacoes.js';
 import { CEU_PROFUNDO } from '../dados/ceuprofundo.js';
 import { VIA_LACTEA } from '../dados/vialactea.js';
 import { METEOROS } from '../dados/meteoros.js';
+import { verSatelite, direcaoDoSol } from './orbitas.js';
 import { SISTEMA, posicao, refracao, faseDaLua, limiteAgora, visibilidade, CEUS } from './astros.js';
 const GR = Math.PI / 180;
 export const semAcento = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -38,7 +39,7 @@ export class Catalogo {
     this.fixos = [...this.estrelas, ...this.profundo, ...this.constelacoes, ...this.meteoros];
     const n1 = this.estrelas.findIndex((e) => e.mag > 1.6);
     this.itens = [...this.sistema, ...this.meteoros, ...this.estrelas.slice(0, n1), ...this.constelacoes, ...this.profundo, ...this.estrelas.slice(n1)];
-    this.porId = new Map(this.itens.map((i) => [i.id, i]));
+    this.porId = new Map(this.itens.map((i) => [i.id, i])); this.base = this.itens; this.satelites = []; this.cometas = []; this.instante = 0;
     // vetores: J2000 -> leste, norte, cima
     const n = this.fixos.length; this.j = new Float64Array(n * 3); this.h = new Float32Array(n * 3);
     this.fixos.forEach((f, i) => { f.i = i; unit(this.j, i * 3, f.ar, f.dec); });
@@ -48,6 +49,20 @@ export class Catalogo {
     this.donoTraco = []; for (const c of this.constelacoes) for (const l of c.tracos) for (let k = 2; k < l.length; k += 2) this.donoTraco.push(c.sigla);
     const v = VIA_LACTEA.length / 3; this.vj = new Float64Array(v * 3); this.vh = new Float32Array(v * 3); this.vn = new Uint8Array(v);
     for (let k = 0; k < v; k++) { unit(this.vj, k * 3, VIA_LACTEA[k * 3], VIA_LACTEA[k * 3 + 1]); this.vn[k] = VIA_LACTEA[k * 3 + 2]; }
+  }
+
+  /** Satélites e cometas entram e saem conforme os dados baixados */
+  definirOrbitas(satelites, cometas) {
+    this.satelites = satelites; this.cometas = cometas; const n = this.sistema.length, conhecidos = satelites.filter((s) => s.proprio);
+    this.itens = [...this.base.slice(0, n), ...conhecidos, ...cometas, ...this.base.slice(n), ...satelites.filter((s) => !s.proprio)]; this.porId = new Map(this.itens.map((i) => [i.id, i])); this.instante = 0;
+  }
+  /** Um satélite cruza o céu em minutos: calcula a cada segundo e desliza entre as duas posições. */
+  moverSatelites(ms) {
+    if (!this.satelites.length || !this.lugar) return;
+    if (!(ms >= this.instante && ms < this.instante + 1000)) {
+      this.instante = ms; for (const s of this.satelites) { const a = verSatelite(s, ms, this.lugar, this.dirSol), b = a && verSatelite(s, ms + 1000, this.lugar, this.dirSol); s.a = b ? a.v : [0, 0, -1]; s.b = b ? b.v : [0, 0, -1]; if (b) { s.km = a.km; s.mag = a.mag; s.aceso = a.aceso; } }
+    }
+    const k = (ms - this.instante) / 1000; for (const s of this.satelites) { const v = [0, 1, 2].map((i) => s.a[i] + (s.b[i] - s.a[i]) * k), n = Math.hypot(...v) || 1; s.v = v.map((x) => x / n); s.alt = Math.asin(Math.max(-1, Math.min(1, s.v[2]))) / GR; s.az = (Math.atan2(s.v[0], s.v[1]) / GR + 360) % 360; if (k === 0) s.visivel = this.ver(s).ver; }
   }
 
   /** Recalcula tudo para uma data, um lugar e a escuridão do céu. */
@@ -64,14 +79,18 @@ export class Catalogo {
     };
     passa(this.j, this.h, true); passa(this.tj, this.th, true); passa(this.vj, this.vh, false);
     for (const s of this.sistema) { Object.assign(s, posicao(s.corpo, data, lugar)); const c = Math.cos(s.alt * GR); s.v = [Math.sin(s.az * GR) * c, Math.cos(s.az * GR) * c, Math.sin(s.alt * GR)]; }
+    for (const c of this.cometas) { const e = [0, 0, 0], q = new Float64Array(3); unit(q, 0, c.ar, c.dec); passa(q, e, true); c.v = e; c.alt = Math.asin(Math.max(-1, Math.min(1, e[2]))) / GR; c.az = (Math.atan2(e[0], e[1]) / GR + 360) % 360; }
+    this.dirSol = direcaoDoSol(data.getTime());
     const [sol, lua] = this.sistema;
     this.data = data; this.lugar = lugar; this.fase = faseDaLua(data); this.inversa = Rotation_HOR_EQJ(t, o).rot;
     this.limiteDesenho = CEUS[ceu].lim; this.claro = 0.35 + 0.65 * Math.max(0, Math.min(1, -sol.alt / 12)); // de dia as estrelas ficam apagadas
     this.ctx = { ceu, solAlt: sol.alt, limite: limiteAgora(ceu, sol.alt, lua.alt, lua.iluminado) };
+    this.instante = 0; this.moverSatelites(data.getTime());
   }
   vetor(it) { return it.v ?? [this.h[it.i * 3], this.h[it.i * 3 + 1], this.h[it.i * 3 + 2]]; }
   azAlt(it) { if (it.v) return { az: it.az, alt: it.alt }; const v = this.vetor(it); return { az: (Math.atan2(v[0], v[1]) / GR + 360) % 360, alt: Math.asin(Math.max(-1, Math.min(1, v[2]))) / GR }; }
   ver(it) {
+    if (it.tipo === 'satelite' && it.v[2] > 0 && !it.aceso) return { ver: false, cod: 'sombra', texto: 'Na sombra da Terra, apagado' };
     const { alt } = this.azAlt(it), r = visibilidade({ ...pega(it), alt }, this.ctx);
     if (r.ver && it.tipo === 'constelacao') { if (alt < 10) return { ver: false, cod: 'baixo', texto: 'Muito baixa no horizonte' }; return { ...r, texto: 'Dá para ver agora' }; }
     if (r.ver && it.tipo === 'meteoro') return { ...r, texto: 'Dá para ver meteoros agora' };
