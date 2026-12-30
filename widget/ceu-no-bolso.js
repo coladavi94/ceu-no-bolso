@@ -6,7 +6,7 @@
 // Mostra os planetas visíveis agora. Tocar no widget abre a página.
 
 // Endereço da página. Vazio = o toque não abre a página.
-const PAGINA = "";
+const PAGINA = "https://coladavi94.github.io/ceu-no-bolso/";
 // Lugar fixo, se não quiser usar o GPS. Ex.: const LUGAR = { lat: -23.55, lon: -46.63 };
 const LUGAR = null;
 
